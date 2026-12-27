@@ -19,27 +19,7 @@ jobs:
             artifact: an7581
             subtarget: an7581
             devices: >-
-              nokia_xg-040g-md-ubi
-              nokia_xg-040g-md-ubi-usb-sfp
-              nokia_xg-040g-tf-ubi
-              gemtek_xg2010g
-              fiberhome_hg5382a
-              fiberhome_hg5585f-ct
-              fiberhome_hg5585f-cu
-              fiberhome_hg5585f-ct-usb-sfp
-              fiberhome_hg5585f-cu-usb-sfp
-              fiberhome_an4475-g2
-              znxt_zn504xg-d
               znxt_zn515xg-d
-              unionman_ung00a
-              h3c_hm2004-du
-          - name: AN7583
-            artifact: an7583
-            subtarget: an7583
-            devices: >-
-              nokia_xg-040g-mf-ubi
-              fiberhome_hg5580a-ubi
-              vsol_v2902a-s
 
     steps:
       - name: Free disk space on runner
@@ -206,7 +186,7 @@ jobs:
       - name: Generate SHA256SUMS
         working-directory: release_assets
         run: |
-          sha256sum *.itb *.bin > SHA256SUMS.txt
+          sha256sum *.itb > SHA256SUMS.txt
           ls -lh
           cat SHA256SUMS.txt
 
